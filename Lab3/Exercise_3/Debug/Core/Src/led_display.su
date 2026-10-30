@@ -1,0 +1,11 @@
+led_display.c:19:6:display7SEG	24	static
+led_display.c:35:6:update7SEG	16	static
+led_display.c:60:6:updateClockBuffer	16	static
+led_display.c:70:6:clearAllTrafficLeds	8	static
+led_display.c:75:6:setTrafficRoad1	24	static
+led_display.c:81:6:setTrafficRoad2	24	static
+led_display.c:87:6:toggleRedLeds	8	static
+led_display.c:92:6:toggleYellowLeds	8	static
+led_display.c:97:6:toggleGreenLeds	8	static
+led_display.c:102:6:setAllTrafficLeds	16	static
+led_display.c:107:6:toggleAllTrafficLeds	8	static

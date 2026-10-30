@@ -1,0 +1,6 @@
+input_processing.c:34:22:is_button_just_pressed	24	static
+input_processing.c:40:22:is_traffic_time_valid	4	static
+input_processing.c:43:13:start_mode_1	8	static
+input_processing.c:55:6:fsm_init	8	static
+input_processing.c:62:13:run_normal_traffic_fsm	8	static
+input_processing.c:115:6:fsm_for_input_processing	16	static
