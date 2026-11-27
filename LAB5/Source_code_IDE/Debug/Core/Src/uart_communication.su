@@ -1,0 +1,2 @@
+uart_communication.c:19:6:uart_communication_init	8	static
+uart_communication.c:25:6:uart_communication_fsm	16	static
